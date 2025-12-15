@@ -1,0 +1,255 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    gap: 0;
+    max-width: 900px;
+    width: 100%;
+    box-shadow: 0 20px 60px rgba(252, 250, 250, 0.15);
+    border-radius: 24px;
+    overflow: hidden;
+}
+
+.result-card {
+    background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+    color: white;
+    padding: 50px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    min-width: 310px;
+    border-radius: 20px;
+}
+
+.result-title {
+    font-size: 20px;
+    font-weight: 300;
+    margin-bottom: 40px;
+    opacity: 0.9;
+}
+
+.score-circle {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background: rgba(79, 70, 229, 0.5);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.score-circle::before {
+    content: '';
+    position: absolute;
+    inset: -3px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), transparent);
+    z-index: 0;
+}
+
+.score-number {
+    font-size: 80px;
+    font-weight: 700;
+    line-height: 1;
+    position: relative;
+    z-index: 1;
+}
+
+.score-total {
+    font-size: 16px;
+    opacity: 0.7;
+    margin-top: 5px;
+    position: relative;
+    z-index: 1;
+}
+
+.result-label {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.result-description {
+    text-align: center;
+    line-height: 1.3;
+    opacity: 0.9;
+    max-width: 280px;
+    padding: 5px;
+}
+
+.summary-card {
+    background: #fefefe;
+    padding: 48px 40px;
+    flex: 1.6;
+    min-width: 310px;
+    display: flex;
+    flex-direction: column;
+}
+
+.summary-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 32px;
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 24px;
+    border-radius: 12px;
+    margin-bottom: 16px;
+    transition: all 0.3s ease;
+}
+
+.stat-item:hover {
+    transform: translateX(4px);
+}
+
+.stat-item.reaction {
+    background: #fef2f2;
+}
+
+.stat-item.memory {
+    background: #fffbeb;
+}
+
+.stat-item.verbal {
+    background: #ecfdf5;
+}
+
+.stat-item.visual {
+    background: #eff6ff;
+}
+
+.stat-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.stat-icon {
+    font-size: 20px;
+}
+
+.stat-label {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.reaction .stat-label {
+    color: #dc2626;
+}
+
+.memory .stat-label {
+    color: #d97706;
+}
+
+.verbal .stat-label {
+    color: #059669;
+}
+
+.visual .stat-label {
+    color: #2563eb;
+}
+
+.stat-score {
+    font-weight: 700;
+    font-size: 18px;
+    color: #1f2937;
+}
+
+.stat-score span {
+    color: #9ca3af;
+    font-weight: 500;
+}
+
+.continue-btn {
+    background: #334155;
+    color: white;
+    border: none;
+    padding: 18px 32px;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: auto;
+    width: 100%;
+    transition: all 0.3s ease;
+}
+
+.continue-btn:hover {
+    background: #1e293b;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .result-card {
+        padding: 40px 30px;
+    }
+
+    .summary-card {
+        padding: 32px 24px;
+    }
+
+    .score-circle {
+        width: 160px;
+        height: 160px;
+    }
+
+    .score-number {
+        font-size: 64px;
+    }
+}
+
+@media screen and (max-width: 320px) {
+
+    .result-card {
+        padding: 40px 10px;
+        min-width: 0px;
+        flex: none;
+        border-radius: 40px;
+
+    }
+
+    .summary-card {
+        padding: 20px;
+        flex: none;
+        min-width: 0px;
+    }
+
+    .stat-item {
+        padding: 20px;
+        
+    }
+
+
+
+
+
+}
